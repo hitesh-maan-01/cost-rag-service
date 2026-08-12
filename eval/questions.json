@@ -1,0 +1,211 @@
+[
+  {
+    "id": "q1",
+    "question": "How long is the normal probation period for a new employee?",
+    "gold_answer": "Six months.",
+    "gold_chunk_ids": [
+      "e9fc967e4372fe760e5cc4bc013fc73b72bd3d6316565933af8acbd117c17d8a",
+      "487f40e774ee29ea9c5f23fa8eb3462812400a2f52b74cab548f49f764ba1b52",
+      "28b9f561b1120850c7d6e39ff8fa0b36b1eea65f224cfbd1d4e582f60a6cd34a"
+    ]
+  },
+  {
+    "id": "q2",
+    "question": "What is the notice period for an employee resigning during probation?",
+    "gold_answer": "Seven calendar days.",
+    "gold_chunk_ids": [
+      "e9fc967e4372fe760e5cc4bc013fc73b72bd3d6316565933af8acbd117c17d8a",
+      "487f40e774ee29ea9c5f23fa8eb3462812400a2f52b74cab548f49f764ba1b52"
+    ]
+  },
+  {
+    "id": "q3",
+    "question": "What is the standard resignation notice period after confirmation?",
+    "gold_answer": "Thirty calendar days.",
+    "gold_chunk_ids": [
+      "e9fc967e4372fe760e5cc4bc013fc73b72bd3d6316565933af8acbd117c17d8a",
+      "487f40e774ee29ea9c5f23fa8eb3462812400a2f52b74cab548f49f764ba1b52"
+    ]
+  },
+  {
+    "id": "q4",
+    "question": "What are the standard working hours from Monday to Friday?",
+    "gold_answer": "9:30 AM to 6:30 PM, with a one-hour lunch break from 1:00 PM to 2:00 PM.",
+    "gold_chunk_ids": [
+      "e9fc967e4372fe760e5cc4bc013fc73b72bd3d6316565933af8acbd117c17d8a",
+      "487f40e774ee29ea9c5f23fa8eb3462812400a2f52b74cab548f49f764ba1b52",
+      "28b9f561b1120850c7d6e39ff8fa0b36b1eea65f224cfbd1d4e582f60a6cd34a"
+    ]
+  },
+  {
+    "id": "q5",
+    "question": "What factors are considered when reviewing an employee during probation?",
+    "gold_answer": "Technical performance, quality of work, professional conduct, attendance, communication, teamwork, and ownership.",
+    "gold_chunk_ids": [
+      "e8db26a00fa835c9930208f0847c28da56865bc5ec37ca3b087415f70d6ddb25",
+      "e9fc967e4372fe760e5cc4bc013fc73b72bd3d6316565933af8acbd117c17d8a",
+      "79b2716ae7ff54ad53293b0a1bb09d02174d2c30b7cbfec65457bea86001ccbd",
+      "2fc87a4ef292275c688ec5b930ecb96180fcc60cbf286ea2cad1144acec46cf1",
+      "37fcc88cd40f58f21ebc46f3538c2bd3b6341ff5a071c56865b8c6afb0c258d3",
+      "2bdc0d0ce717525220b08ab6fe2cf3b345bb30203630f1f2d67d070b27b84677",
+      "8730491bf8f62daf2df1854e63ecf7b2174b900576d9a88e516835d2d22e8916",
+      "487f40e774ee29ea9c5f23fa8eb3462812400a2f52b74cab548f49f764ba1b52",
+      "28b9f561b1120850c7d6e39ff8fa0b36b1eea65f224cfbd1d4e582f60a6cd34a",
+      "527837728d7525ad017841d4f0faed50d3f1e4e0f852bcc25d940d7bb6320a19",
+      "8522ac813ed3e9d423162c22b2d069c6b87059215df99ab6b16e015b6b5c22ad",
+      "1db4d95f65c1d64b00bb4213e04d795a5f9c490d90dc288d457aaef5d8e83d1a",
+      "e7b3a4db5827dff2f2ab3397fbb376df16220529c021cd321070b5596a8642f3",
+      "b321f1c2f8778e7654061d12061bb47f2e0ee365d26a102f18dd2859015c6b75",
+      "68554addeb1bc28dbee2413cba8b4c830acfbdef8a3da6a2f1797bec91e9b4af",
+      "9f2829e91a1e6dac93551d05baee1c02278f6532708fc5d51b2522895cc4afa1"
+    ]
+  },
+  {
+    "id": "q6",
+    "question": "When is monthly salary normally credited?",
+    "gold_answer": "On or before the last working day of each month, subject to banking and payroll processing.",
+    "gold_chunk_ids": [
+      "e8db26a00fa835c9930208f0847c28da56865bc5ec37ca3b087415f70d6ddb25",
+      "37fcc88cd40f58f21ebc46f3538c2bd3b6341ff5a071c56865b8c6afb0c258d3"
+    ]
+  },
+  {
+    "id": "q7",
+    "question": "How often are performance reviews normally conducted?",
+    "gold_answer": "Annually.",
+    "gold_chunk_ids": [
+      "e8db26a00fa835c9930208f0847c28da56865bc5ec37ca3b087415f70d6ddb25",
+      "37fcc88cd40f58f21ebc46f3538c2bd3b6341ff5a071c56865b8c6afb0c258d3"
+    ]
+  },
+  {
+    "id": "q8",
+    "question": "Does a performance review automatically guarantee a salary increase?",
+    "gold_answer": "No. Compensation changes depend on individual performance, business performance, budget, and management approval.",
+    "gold_chunk_ids": [
+      "e8db26a00fa835c9930208f0847c28da56865bc5ec37ca3b087415f70d6ddb25",
+      "37fcc88cd40f58f21ebc46f3538c2bd3b6341ff5a071c56865b8c6afb0c258d3",
+      "2bdc0d0ce717525220b08ab6fe2cf3b345bb30203630f1f2d67d070b27b84677",
+      "8730491bf8f62daf2df1854e63ecf7b2174b900576d9a88e516835d2d22e8916"
+    ]
+  },
+  {
+    "id": "q9",
+    "question": "What documentation is normally required for business expense reimbursement?",
+    "gold_answer": "Appropriate receipts or other required supporting documentation.",
+    "gold_chunk_ids": [
+      "e8db26a00fa835c9930208f0847c28da56865bc5ec37ca3b087415f70d6ddb25",
+      "37fcc88cd40f58f21ebc46f3538c2bd3b6341ff5a071c56865b8c6afb0c258d3",
+      "2bdc0d0ce717525220b08ab6fe2cf3b345bb30203630f1f2d67d070b27b84677",
+      "8730491bf8f62daf2df1854e63ecf7b2174b900576d9a88e516835d2d22e8916"
+    ]
+  },
+  {
+    "id": "q10",
+    "question": "What factors can affect promotion decisions?",
+    "gold_answer": "Role requirements, demonstrated performance, sustained ownership, relevant skills, business needs, and available positions.",
+    "gold_chunk_ids": [
+      "e8db26a00fa835c9930208f0847c28da56865bc5ec37ca3b087415f70d6ddb25",
+      "37fcc88cd40f58f21ebc46f3538c2bd3b6341ff5a071c56865b8c6afb0c258d3",
+      "8730491bf8f62daf2df1854e63ecf7b2174b900576d9a88e516835d2d22e8916"
+    ]
+  },
+  {
+    "id": "q11",
+    "question": "How many paid annual leave days does a confirmed full-time employee receive per calendar year?",
+    "gold_answer": "Eighteen paid annual leave days.",
+    "gold_chunk_ids": [
+      "79b2716ae7ff54ad53293b0a1bb09d02174d2c30b7cbfec65457bea86001ccbd",
+      "8522ac813ed3e9d423162c22b2d069c6b87059215df99ab6b16e015b6b5c22ad",
+      "1db4d95f65c1d64b00bb4213e04d795a5f9c490d90dc288d457aaef5d8e83d1a"
+    ]
+  },
+  {
+    "id": "q12",
+    "question": "How many paid sick leave days are provided per calendar year?",
+    "gold_answer": "Twelve paid sick leave days.",
+    "gold_chunk_ids": [
+      "79b2716ae7ff54ad53293b0a1bb09d02174d2c30b7cbfec65457bea86001ccbd",
+      "8522ac813ed3e9d423162c22b2d069c6b87059215df99ab6b16e015b6b5c22ad"
+    ]
+  },
+  {
+    "id": "q13",
+    "question": "How far in advance should planned annual leave normally be requested?",
+    "gold_answer": "At least five working days in advance.",
+    "gold_chunk_ids": [
+      "79b2716ae7ff54ad53293b0a1bb09d02174d2c30b7cbfec65457bea86001ccbd",
+      "8522ac813ed3e9d423162c22b2d069c6b87059215df99ab6b16e015b6b5c22ad",
+      "1db4d95f65c1d64b00bb4213e04d795a5f9c490d90dc288d457aaef5d8e83d1a"
+    ]
+  },
+  {
+    "id": "q14",
+    "question": "Are public holidays included in the annual leave balance?",
+    "gold_answer": "No. Public holidays listed on the official company calendar are separate from annual leave balances.",
+    "gold_chunk_ids": [
+      "79b2716ae7ff54ad53293b0a1bb09d02174d2c30b7cbfec65457bea86001ccbd",
+      "8522ac813ed3e9d423162c22b2d069c6b87059215df99ab6b16e015b6b5c22ad",
+      "1db4d95f65c1d64b00bb4213e04d795a5f9c490d90dc288d457aaef5d8e83d1a",
+      "e7b3a4db5827dff2f2ab3397fbb376df16220529c021cd321070b5596a8642f3"
+    ]
+  },
+  {
+    "id": "q15",
+    "question": "Is submitting a leave request enough to consider the leave approved?",
+    "gold_answer": "No. The employee should wait for the appropriate approval and check the status in the designated system.",
+    "gold_chunk_ids": [
+      "8522ac813ed3e9d423162c22b2d069c6b87059215df99ab6b16e015b6b5c22ad",
+      "1db4d95f65c1d64b00bb4213e04d795a5f9c490d90dc288d457aaef5d8e83d1a"
+    ]
+  },
+  {
+    "id": "q16",
+    "question": "Should employees share their company passwords with colleagues?",
+    "gold_answer": "No. Employees must not share passwords with colleagues.",
+    "gold_chunk_ids": [
+      "2fc87a4ef292275c688ec5b930ecb96180fcc60cbf286ea2cad1144acec46cf1",
+      "b321f1c2f8778e7654061d12061bb47f2e0ee365d26a102f18dd2859015c6b75",
+      "68554addeb1bc28dbee2413cba8b4c830acfbdef8a3da6a2f1797bec91e9b4af"
+    ]
+  },
+  {
+    "id": "q17",
+    "question": "What should an employee do after receiving a suspicious message requesting credentials?",
+    "gold_answer": "The employee should treat it as potentially suspicious, avoid providing credentials, verify the request through a trusted channel, and report it through the designated security or IT channel.",
+    "gold_chunk_ids": [
+      "2fc87a4ef292275c688ec5b930ecb96180fcc60cbf286ea2cad1144acec46cf1",
+      "b321f1c2f8778e7654061d12061bb47f2e0ee365d26a102f18dd2859015c6b75"
+    ]
+  },
+  {
+    "id": "q18",
+    "question": "Can company or customer information be stored in a personal cloud drive?",
+    "gold_answer": "No. Company and customer information should not be stored in personal cloud drives or other unapproved locations.",
+    "gold_chunk_ids": [
+      "2fc87a4ef292275c688ec5b930ecb96180fcc60cbf286ea2cad1144acec46cf1",
+      "b321f1c2f8778e7654061d12061bb47f2e0ee365d26a102f18dd2859015c6b75",
+      "68554addeb1bc28dbee2413cba8b4c830acfbdef8a3da6a2f1797bec91e9b4af",
+      "9f2829e91a1e6dac93551d05baee1c02278f6532708fc5d51b2522895cc4afa1"
+    ]
+  },
+  {
+    "id": "q19",
+    "question": "What should an employee do if a company device is lost or stolen?",
+    "gold_answer": "Report the lost or stolen device promptly so that access can be reviewed.",
+    "gold_chunk_ids": [
+      "2fc87a4ef292275c688ec5b930ecb96180fcc60cbf286ea2cad1144acec46cf1",
+      "b321f1c2f8778e7654061d12061bb47f2e0ee365d26a102f18dd2859015c6b75",
+      "68554addeb1bc28dbee2413cba8b4c830acfbdef8a3da6a2f1797bec91e9b4af"
+    ]
+  },
+  {
+    "id": "q20",
+    "question": "Do confidentiality obligations necessarily end when an employee leaves the company?",
+    "gold_answer": "No. Confidentiality obligations may continue after employment ends.",
+    "gold_chunk_ids": [
+      "b321f1c2f8778e7654061d12061bb47f2e0ee365d26a102f18dd2859015c6b75",
+      "9f2829e91a1e6dac93551d05baee1c02278f6532708fc5d51b2522895cc4afa1"
+    ]
+  }
+]
